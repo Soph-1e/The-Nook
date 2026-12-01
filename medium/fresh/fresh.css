@@ -1,0 +1,24 @@
+
+head{
+
+  font-style: normal;
+  font-family: 'Courier New', Courier, monospace;
+  color: whitesmoke
+}
+
+body{
+    background-color: black;
+  text-align: center;
+  font-style: normal;
+  font-family: 'Courier New', Courier, monospace;
+  color: whitesmoke
+
+}
+
+.div {
+  background-color: black;
+  width: 900px;
+  border: 15px;
+  padding: 50px;
+  margin: 20px;
+}

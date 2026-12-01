@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <link rel="icon" type="image/gif" href="fish3.gif">
+        <title>Fish Guts</title>
+        <link rel="stylesheet" href="bloat.css">
+
+        <script>
+var i = 0;
+var txt = 'My wings, used to catch the eye of another of my species, now sit without purpose or use on display in someones living room.';
+var speed = 50;
+function typeWriter() {
+  if (i < txt.length) {
+    document.getElementById("demo").innerHTML += txt.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
+}S
+</script>
+    </head>
+     <link rel="icon" type="image/gif" href="fish3.gif">
+    <body>
+        <p><a href="actived/actived.html">
+<img src="decaybut.png" alt="Start" width="500">
+     </a></p>
+     </div>
+        </br>
+        </br>
+        <div>
+            <h1>Active Decay</h1>
+            <button onclick="typeWriter()">Click me</button>
+            <div id="demo">    
+        </div>
+    </body>
+</html>

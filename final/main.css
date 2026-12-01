@@ -3,7 +3,13 @@ html{
 }
 
 body{
- background-image: url('Forest.png');
- background-size: cover;
+ background-color: aliceblue;
+}
+
+div {
+  width: 320px;
+  height: 50px;
+  padding: 10px;
+  margin: 0;
 }
 

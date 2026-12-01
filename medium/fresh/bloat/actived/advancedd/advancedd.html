@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <link rel="icon" type="image/gif" href="fish5.gif">
+        <title>Fish Guts</title>
+        <link rel="stylesheet" href="advancedd.css">
+
+                        <script>
+var i = 0;
+var txt = 'I shall forever be displayed for the world to see that my life was without meaning or use. ';
+var speed = 50;
+function typeWriter() {
+  if (i < txt.length) {
+    document.getElementById("demo").innerHTML += txt.charAt(i);
+    i++;
+    setTimeout(typeWriter, speed);
+  }
+}S
+</script>
+    </head>
+     <link rel="icon" type="image/gif" href="fish5.gif">
+    <body>
+        <p><a href="dry/dry.html">
+<img src="drybut.png" alt="Start" width="500">
+     </a></p>
+     </div>
+        </br>
+        </br>
+        <div>
+            <h1>Dry</h1>
+            <button onclick="typeWriter()">Click me</button>
+            <div id="demo">    
+        </div>
+    </body>
+</html>
